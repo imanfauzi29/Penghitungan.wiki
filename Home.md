@@ -7,3 +7,11 @@ Membuat penghitungan dasar matematika dengan menggunakan CLI sebagai bahan pelaj
 ![aaa](https://github.com/imanfauzi29/Penghitungan/blob/master/image/Screenshot%20from%202020-01-16%2019-11-23.png)
 
 
+
+![img](https://github.com/imanfauzi29/Penghitungan/blob/master/image/Screenshot%20from%202020-01-16%2019-11-58.png)
+
+
+
+
+![img](https://github.com/imanfauzi29/Penghitungan/blob/master/image/Screenshot%20from%202020-01-16 19-12-32.png)
+
